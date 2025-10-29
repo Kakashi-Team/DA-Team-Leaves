@@ -1,0 +1,5 @@
+{
+  "name": "Team Leave Tracker",
+  "description": "A simple and elegant application for teams to track leave, work-from-home days, and half-days with a shared calendar view.",
+  "requestFramePermissions": []
+}
